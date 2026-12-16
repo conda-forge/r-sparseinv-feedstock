@@ -3,7 +3,7 @@
 
 package:
   name: r-sparseinv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 67b8d832b2ead2d1eac3cf3f834cac99073810e81bf24b162dc799293695f1a3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
